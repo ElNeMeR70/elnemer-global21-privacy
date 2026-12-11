@@ -1,0 +1,22 @@
+<?php header('Content-Type: text/html; charset=UTF-8'); ?>
+<!DOCTYPE html><html><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Nemr Digital Solutions — Global Apps Privacy Center</title><style>body{font-family:system-ui,sans-serif;max-width:860px;margin:32px auto;padding:0 18px;line-height:1.8;background:#f4f9f7;color:#0f2922}li{background:#fff;margin:8px 0;padding:12px 16px;border-radius:12px;border:1px solid #d1fae5;list-style:none}a{color:#064e3b;text-decoration:none}</style></head><body><h1>🛡️ Nemr Digital Solutions — Privacy &amp; Support Center</h1><ul><li><a href="g01_usa_taxdeduct/privacy.php"><strong>TaxDeduct AI: 1099 Write-Off</strong> (USA • <code>com.elnemer.taxDeductUsa</code>)</a></li>
+<li><a href="g02_usa_hoafight/privacy.php"><strong>HOA &amp; Ticket Fight AI</strong> (USA • <code>com.elnemer.hoaFightUsa</code>)</a></li>
+<li><a href="g03_usa_carneg/privacy.php"><strong>DealerSlash AI: Car Deal</strong> (USA • <code>com.elnemer.carNegUsa</code>)</a></li>
+<li><a href="g04_chn_gaokao/privacy.php"><strong>清北专注：高考倒计时与番茄钟</strong> (CHN • <code>com.elnemer.gaokaoTimerCn</code>)</a></li>
+<li><a href="g05_chn_mortgage/privacy.php"><strong>房贷精算师：提前还款与LPR</strong> (CHN • <code>com.elnemer.fangdaiCalcCn</code>)</a></li>
+<li><a href="g06_chn_babysleep/privacy.php"><strong>宝宝安睡：白噪音与喂养记录</strong> (CHN • <code>com.elnemer.baobaoSleepCn</code>)</a></li>
+<li><a href="g07_jpn_furusato/privacy.php"><strong>ふるさと納税・控除シミュレーター</strong> (JPN • <code>com.elnemer.furusatoJp</code>)</a></li>
+<li><a href="g08_jpn_calorie/privacy.php"><strong>コンビニPFC・糖質スキャンAI</strong> (JPN • <code>com.elnemer.konbiniCalJp</code>)</a></li>
+<li><a href="g09_jpn_sleep/privacy.php"><strong>睡眠負債リセット・夜勤リズム</strong> (JPN • <code>com.elnemer.suiminShiftJp</code>)</a></li>
+<li><a href="g10_gbr_council/privacy.php"><strong>CouncilTax &amp; PCN Appeal AI</strong> (GBR • <code>com.elnemer.councilTaxUk</code>)</a></li>
+<li><a href="g11_gbr_mortgage/privacy.php"><strong>UK Remortgage &amp; Stamp Duty AI</strong> (GBR • <code>com.elnemer.ukRemortgage</code>)</a></li>
+<li><a href="g12_gbr_energy/privacy.php"><strong>Ofgem Tariff &amp; EPC Saver AI</strong> (GBR • <code>com.elnemer.energySaverUk</code>)</a></li>
+<li><a href="g13_bra_clt/privacy.php"><strong>Calculadora CLT &amp; Rescisão Pro</strong> (BRA • <code>com.elnemer.cltRescisaoBr</code>)</a></li>
+<li><a href="g14_bra_dividas/privacy.php"><strong>QuitaDívida AI: Juros &amp; Score</strong> (BRA • <code>com.elnemer.limpaNomeBr</code>)</a></li>
+<li><a href="g15_bra_marmita/privacy.php"><strong>Marmita Fit: Calorias &amp; Dieta</strong> (BRA • <code>com.elnemer.marmitaFitBr</code>)</a></li>
+<li><a href="g16_are_gratuity/privacy.php"><strong>نهاية الخدمة والإقامة الإمارات</strong> (ARE • <code>com.elnemer.uaeGratuity</code>)</a></li>
+<li><a href="g17_are_ejari/privacy.php"><strong>فاحص الإيجار والـ RERA دبي</strong> (ARE • <code>com.elnemer.ejariRentAe</code>)</a></li>
+<li><a href="g18_are_salik/privacy.php"><strong>سالك وبترول الإمارات: توفير</strong> (ARE • <code>com.elnemer.salikFuelAe</code>)</a></li>
+<li><a href="g19_sau_qiwa/privacy.php"><strong>حاسبة نظام العمل ونهاية الخدمة</strong> (SAU • <code>com.elnemer.saudiEosbSa</code>)</a></li>
+<li><a href="g20_sau_ejar/privacy.php"><strong>فاحص التمويل العقاري والإيجار</strong> (SAU • <code>com.elnemer.ejarAqarSa</code>)</a></li>
+<li><a href="g21_sau_calorie/privacy.php"><strong>سعراتي السعودية: كبسة ومطاعم</strong> (SAU • <code>com.elnemer.kabsaCalSa</code>)</a></li></ul></body></html>
